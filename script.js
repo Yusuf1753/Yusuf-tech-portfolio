@@ -41,11 +41,11 @@ function greetings () {
   // const name = 'Yusuf';
  
   let result = '';
-  if (getHour >= 5 && getHour < 12) {
+  if (getHour >= 5 && getHour <= 11) {
     result = `Good Morning ${name}!`;
-  } else  if (getHour >= 12 && getHour < 17) {
+  } else  if (getHour >= 12 && getHour <= 16) {
     result = `Good Afternoon ${name}!`;
-  } else  if (getHour >= 17 && getHour < 21) {
+  } else  if (getHour >= 17 && getHour <= 20) {
     result = `Good Evening ${name}!`;
   }  else {
     result = `Good Night ${name}!`;
