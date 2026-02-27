@@ -43,9 +43,9 @@ function greetings () {
   let result = '';
   if (getHour >= 5 && getHour < 12) {
     result = `Good Morning ${name}!`;
-  } else  if (getHour > 12 && getHour <= 17) {
+  } else  if (getHour >= 12 && getHour < 17) {
     result = `Good Afternoon ${name}!`;
-  } else  if (getHour > 17 && getHour <= 19) {
+  } else  if (getHour >= 17 && getHour < 21) {
     result = `Good Evening ${name}!`;
   }  else {
     result = `Good Night ${name}!`;
@@ -54,3 +54,4 @@ function greetings () {
 }
 
 greetings();
+
