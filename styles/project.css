@@ -1,0 +1,235 @@
+
+/* -------Latest Project---------------- */
+
+/*
+1 Invisible Card
+2 profile cart
+3 sign-up form
+4 Slide Show
+5 Small todo-app
+6 My portfolio
+*/
+
+.latest-project {
+  width: 95%;
+  padding-top: 100px;
+  position: relative;
+}
+
+.project-para {
+  text-align: center;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.project-head {
+  color: aqua;
+  text-align: center;
+  font-size: 35px;
+  margin-bottom: 30px;
+}
+
+.project-div {
+  display: flex;
+  width: 500px;
+  /* background-color: blue; */
+  justify-content: space-evenly;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.project-image {
+  margin-top: 100px;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  column-gap: 100px;
+  row-gap: 100px;
+  padding-left: 100px;
+  padding-right: 100px;
+}
+
+.card-wrapper {
+  box-shadow: 0 0 10px aqua;
+  border-radius: 5px;
+  color: black;
+  width: 400px;
+}
+
+.card-wrapper-1 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/invisibe-card.png) center no-repeat;
+  background-size: cover;
+}
+
+.card-wrapper-2 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/profile-cart.png) center no-repeat;
+  background-size: contain;
+}
+
+.card-wrapper-3 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/sign-up-2.png) center no-repeat;
+  background-size: contain;
+}
+
+.card-wrapper-4 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/transaction.png) center no-repeat;
+  background-size: contain;
+}
+
+.card-wrapper-5 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/my-todo-app.png) center no-repeat;
+  background-size: contain;
+}
+
+.card-wrapper-6 {
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)) ,url(url-images/portfolio.png) center no-repeat;
+  background-size: contain;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  opacity: 0;
+  transition: transform .5s, opacity .7s;
+}
+
+.card:hover {
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+.card-img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  opacity: 0;
+}
+
+.card h1 {
+  font-size: 30px;
+  text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.787);
+  color: aqua;
+  text-decoration: underline;
+  font-style: italic;
+  text-align: center;
+}
+
+.card p {
+  font-size: 16px;
+  letter-spacing: 1px;
+  background-color: aqua;
+  font-weight: 600;
+  line-height: 25px;
+  border-radius: 5px;
+}
+
+.card-span {
+  display: block;
+  margin-top: 8px;
+}
+
+.card-h3 {
+  margin-top: 15px;
+  margin-bottom: 20px;
+  color: black;
+  background: linear-gradient(to left, lime, aqua);
+  transform: skewX(-20deg);
+}
+
+.card-btn {
+  width: 180px;
+  padding-top: 12px;
+  font-size: 16px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: linear-gradient(to left, lightpink, aqua);
+  border-radius: 20px;
+  cursor: pointer;
+  transform: perspective(500px) rotateY(20deg);
+}
+
+@media (max-width: 1700px) {
+  .project-image {
+    column-gap: 50px;
+    margin-left: -80px;
+  }
+}
+
+@media (max-width: 1550px) {
+  .project-image {
+    margin-left: -100px;
+
+  }
+}
+
+@media (max-width: 1500px) {
+  .card-wrapper {
+    width: 380px;
+  }
+}
+
+@media (max-width: 1450px) {
+  .project-image {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 100px;
+  }
+
+  .card-wrapper {
+    width: 400px;
+  }
+}
+
+@media (max-width: 1450px) {
+  .project-image {
+    column-gap: 50px;
+  }
+
+  .card-wrapper {
+    width: 380px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .project-image {
+    margin: 100px 2px 80px -120px;
+  }
+
+  .card-wrapper {
+    width: 350px;
+  }
+}
+
+@media (max-width: 900px) {
+  .project-image {
+    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-wrapper {
+    width: 400px;
+  }
+}
+
+@media (max-width: 700px) {
+  .project-image {
+    margin: 100px 10px 80px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .project-image {
+    width: 90%;
+    margin: 100px 10px 80px 10px;
+  }
+
+  .card-wrapper {
+    width: 350px;
+    margin-left: -20px;
+  }
+}

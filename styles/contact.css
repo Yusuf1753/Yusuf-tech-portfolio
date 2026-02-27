@@ -1,0 +1,154 @@
+
+
+/* ---------------Contact Section----- */
+
+.contact {
+  background-color: rgb(77, 81, 86);
+  padding-top: 120px;
+  position: relative;
+}
+
+.contact p {
+  text-align: center;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.contact h2 {
+  text-align: center;
+  font-size: 30px;
+  color: aqua;
+  margin-bottom: 30px;
+}
+
+.contact-me {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  /* width: 900px;
+  height: 200px; */
+}
+
+.contact-me input {
+  width: 800px;
+  padding: 10px;
+  background-color: rgba(37, 3, 33, 0.759);
+  margin-top: 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  color: #fff;
+  font-size: 16px;
+}
+
+.text:focus {
+  border: 1px solid aqua;
+}
+
+.message {
+  height: 180px; 
+}
+
+.send-message {
+  font-size: 16px;
+  margin-top: 30px;
+  width: 150px;
+  padding: 15px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  background-color: aqua;
+  box-shadow: 0 0 10px aqua;
+  letter-spacing: 1px;
+  position: absolute;
+  left: 50%;
+  cursor: pointer;
+}
+
+@media (max-width: 1000px) {
+  .contact-me input {
+    width: 650px;
+    margin-left: -50px;
+  }
+}
+
+@media (max-width: 830px) {
+  .contact-me input {
+    width: 500px;
+  }
+}
+
+@media (max-width: 650px) {
+  .contact {
+    width: 90%;
+  }
+
+  .contact-me input {
+    width: 400px;
+  }
+}
+
+@media (max-width: 550px) {
+  .contact {
+    width: 94%;
+    /* margin-right: 10px; */
+  }
+}
+
+@media (max-width: 500px) {
+  .contact {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact {
+    width: 130%;
+  }
+}
+
+/* --------Tablet Usage---------- */
+/*
+@media (max-width: 1000px) {
+  .project-image {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 100px;
+    row-gap: 100px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+}
+*/
+
+/* ----Phone Usage */
+
+/*
+@media (max-width: 360px) {
+  .ul-links {
+    display: none;
+  }
+
+  .header {
+    width: 200px;
+  }
+
+  .service-container {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .project-image {
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: 1fr;
+    column-gap: 100px;
+    row-gap: 100px;
+    padding-left: 100px;
+    padding-right: 100px;
+  }
+}
+*/

@@ -1,0 +1,228 @@
+
+/* -----------Portfolio section---------------- */
+
+.portfolio {
+  width: 100%;
+  background-color: rgb(41, 46, 51);
+  padding: 100px 0 40px 0;
+}
+
+.portfolio p {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.portfolio h2 {
+  text-align: center;
+  letter-spacing: 1px;
+  color: aqua;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.tech-pro {
+  padding: 0 50px 0 120px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 80px;
+}
+
+.technical h2 {
+  color: #fff;
+}
+
+.skills {
+  margin-bottom: 50px;
+}
+
+.skills span {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.skills p {
+  width: 100%;
+  height: 5px;
+  background-color: rgb(37, 3, 33);
+  border-radius: 7px;
+  position: relative;
+  text-align: center;
+  /* margin-top: -2px; */
+}
+
+.seventy::before {
+  content: '';
+  position: absolute;
+  background-color: rgba(0, 255, 255, 0.624);
+  top: 0;
+  left: 0;
+  width: 70%;
+  height: 100%;
+  border-radius: 7px;
+  box-shadow: 1px 0 5px aqua;
+}
+
+.sixty::before {
+  content: '';
+  position: absolute;
+  background-color: rgba(0, 255, 255, 0.624);
+  top: 0;
+  left: 0;
+  width: 60%;
+  height: 100%;
+  border-radius: 7px;
+  box-shadow: 1px 0 5px aqua;
+}
+
+.fifty::before {
+  content: '';
+  position: absolute;
+  background-color: rgba(0, 255, 255, 0.624);
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  border-radius: 7px;
+  box-shadow: 1px 0 5px aqua;
+}
+
+.thirty::before {
+  content: '';
+  position: absolute;
+  background-color: rgba(0, 255, 255, 0.624);
+  top: 0;
+  left: 0;
+  width: 30%;
+  height: 100%;
+  border-radius: 7px;
+  box-shadow: 1px 0 5px aqua;
+}
+
+/* .professionals {
+
+} */
+
+.professionals h2 {
+  color: #fff;
+}
+
+.profession {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 90px;
+  column-gap: 30px;
+  margin: 100px 10px 20px 10px;
+}
+
+.pofessional {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pofession {
+  height: 120px;
+  width: 120px;
+  border-radius: 50%;
+  border: 2px solid aqua;
+  outline: 5px dotted aqua;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+@media (max-width: 1700px) {
+  .tech-pro {
+    padding: 0 30px 0 30px;
+    display: grid;
+    grid-template-columns: 690px 1fr;
+    column-gap: 80px;
+  }
+
+  .profession {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 90px;
+    column-gap: 30px;
+    margin: 100px 10px 20px 10px;
+  }
+
+  .pofessional {
+    padding: 0;
+  }
+}
+
+@media (max-width: 1400px) {
+  .portfolio {
+    width: 100%;
+  }
+
+  .tech-pro {
+    padding: 0 30px 0 30px;
+    display: grid;
+    grid-template-columns: 650px 1fr;
+    column-gap: 20px;
+  }
+
+  .profession {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+    margin: 20px 10px 20px 10px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .tech-pro {
+    padding: 0 30px 0 30px;
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+  }
+
+  .profession {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 90px;
+    column-gap: 30px;
+    margin: 100px 10px 20px 10px;
+  }
+}
+
+@media (max-width: 800px) {
+  .profession {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 90px;
+    column-gap: 30px;
+    margin: 100px 10px 20px 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  .portfolio {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 550px) {
+  .portfolio {
+    width: 500px;
+  }
+}
+
+@media (max-width: 500px) {
+  .profession {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 90px;
+    column-gap: 30px;
+    margin: 100px 10px 20px 10px;
+  }
+}
